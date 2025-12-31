@@ -1,0 +1,45 @@
+#box {
+  background-color: rgb(51, 239, 51);
+  color: blue;
+  font-size: 25px;
+}
+
+.div-2 {
+  background-color: blue;
+  color: white;
+}
+
+.font-500 {
+  font-weight: 500;
+}
+
+.text-24 {
+  font-size: 24px;
+}
+
+.button {
+  height: 36px;
+  background-color: #28add2;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.button:hover {
+  cursor: pointer;
+  background-color: rgb(214, 63, 63);
+}
+
+.button:focus {
+  background-color: red;
+}
+
+.button:active {
+  background-color: blue;
+}
+
+.heading-3,
+.heading-4 {
+  color: red !important;
+  text-align: left;
+}
